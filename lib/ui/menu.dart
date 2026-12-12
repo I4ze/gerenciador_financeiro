@@ -269,7 +269,7 @@ class MenuFinanceiro {
         final barra = '█' * (percentual / 5).round();
         print(
           '  ${categoria.padRight(14)} ${formatarReais(total).padLeft(14)}  '
-          '${percentual.toStringAsFixed(1).padLeft(5)}% $barra',
+          '${percentual.toStringAsFixed(1).replaceAll('.', ',').padLeft(5)}% $barra',
         );
       });
     }
