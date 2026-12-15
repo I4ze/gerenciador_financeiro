@@ -9,8 +9,7 @@ Gerenciador financeiro de terminal feito em Dart para o **Desafio 3 (Meu Gerenci
 
 ## Trilha
 
-<!-- Preencha com o nome da trilha -->
-Trilha: _nome da trilha_
+Trilha: Desenvolvimento Mobile
 
 ## Sobre o projeto
 
@@ -72,5 +71,4 @@ dart test
 
 ## Vídeo de apresentação
 
-<!-- Cole aqui o link do vídeo -->
-Link: _adicionar link do vídeo_
+Link: https://drive.google.com/file/d/1LAI0g68kuPmNJ1_eEzegfgFPc8g55v-J/view?usp=sharing
